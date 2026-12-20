@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>SUPER ALI WARZONE</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+
+body{
+font-family:Tahoma,Arial;
+background:#080808;
+color:white;
+}
+
+:root{
+--gold:#f5c542;
+--dark:#080808;
+}
+
+header{
+background:#090909;
+border-bottom:1px solid #b78b2b;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav{
+max-width:1150px;
+margin:auto;
+padding:18px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.logo{
+font-size:23px;
+font-weight:1000;
+color:var(--gold);
+}
+
+.logo span{color:white}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:5px;
+font-size:13px;
+}
+
+nav a:hover{color:var(--gold)}
+
+.hero{
+min-height:570px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:60px 20px;
+background:
+radial-gradient(ellipse at center,#59451b55,transparent 60%),
+linear-gradient(140deg,#080808,#191408,#050505);
+}
+
+.hero-content{max-width:850px}
+
+.tag{
+display:inline-block;
+border:1px solid var(--gold);
+color:var(--gold);
+padding:10px 20px;
+border-radius:30px;
+font-size:12px;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:clamp(43px,9vw,85px);
+color:var(--gold);
+text-shadow:0 0 25px #f5c54255;
+}
+
+.hero h1 span{
+display:block;
+color:white;
+}
+
+.hero p{
+color:#ccc;
+line-height:2.2;
+margin:25px auto;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:14px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 27px;
+border-radius:8px;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+filter:brightness(1.2);
+}
+
+.btn-gold{
+background:linear-gradient(120deg,#bd8d20,#ffe17b,#bd8d20);
+color:#111;
+}
+
+.btn-dark{
+border:1px solid var(--gold);
+color:var(--gold);
+background:#111;
+}
+
+.section{
+max-width:1150px;
+margin:auto;
+padding:70px 22px;
+}
+
+.section-title{
+text-align:center;
+font-size:30px;
+color:var(--gold);
+margin-bottom:18px;
+}
+
+.subtitle{
+text-align:center;
+color:#999;
+line-height:2;
+margin-bottom:35px;
+font-size:14px;
+}
+
+.status{
+text-align:center;
+padding:35px 20px;
+background:linear-gradient(135deg,#17130a,#101010);
+border:1px solid #9c782b;
+border-radius:15px;
+}
+
+.status h3{
+color:var(--gold);
+font-size:24px;
+margin-bottom:15px;
+}
+
+.status p{
+color:#bbb;
+line-height:2;
+}
+
+.timer{
+display:flex;
+justify-content:center;
+gap:12px;
+margin:28px 0;
+flex-wrap:wrap;
+direction:ltr;
+}
+
+.time-box{
+background:#080808;
+border:1px solid #b88d32;
+border-radius:10px;
+padding:16px 20px;
+min-width:75px;
+}
+
+.time-box strong{
+display:block;
+font-size:27px;
+color:var(--gold);
+}
+
+.time-box small{
+display:block;
+color:#aaa;
+margin-top:7px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+}
+
+.card{
+background:linear-gradient(145deg,#191919,#0c0c0c);
+border:1px solid #57451e;
+border-radius:13px;
+padding:27px 20px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-7px);
+border-color:var(--gold);
+}
+
+.emoji{
+font-size:40px;
+margin-bottom:17px;
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:12px;
+}
+
+.card p{
+color:#aaa;
+font-size:13px;
+line-height:2;
+}
+
+.about{
+background:linear-gradient(135deg,#17130a,#111);
+border-right:4px solid var(--gold);
+padding:30px;
+border-radius:12px;
+color:#ccc;
+line-height:2.5;
+}
+
+.news{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+}
+
+.news-item{
+background:#131313;
+border:1px solid #57451e;
+border-radius:12px;
+padding:25px;
+}
+
+.news-item h3{
+color:var(--gold);
+margin-bottom:12px;
+}
+
+.news-item p{
+color:#aaa;
+font-size:13px;
+line-height:2;
+}
+
+.badge{
+display:inline-block;
+background:#3a2b0d;
+color:#ffdb75;
+padding:6px 12px;
+border-radius:20px;
+font-size:11px;
+margin-bottom:14px;
+}
+
+footer{
+background:#050505;
+border-top:1px solid #9c782b;
+text-align:center;
+padding:35px 15px;
+color:#aaa;
+line-height:2.5;
+font-size:13px;
+}
+
+footer strong{color:var(--gold)}
+
+@media(max-width:700px){
+nav{justify-content:center}
+nav a{margin:5px}
+.features{grid-template-columns:repeat(2,1fr)}
+.news{grid-template-columns:1fr}
+.hero{min-height:500px}
+}
+
+@media(max-width:420px){
+.features{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">⚔ SUPER <span>ALI</span> WARZONE</div>
+
+<div>
+<a href="#home">خانه</a>
+<a href="#download">دانلود</a>
+<a href="#features">امکانات</a>
+<a href="#about">درباره بازی</a>
+<a href="#news">اخبار</a>
+</div>
+</nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+<div class="hero-content">
+
+<div class="tag">OFFICIAL GAME WEBSITE</div>
+
+<h1>
+SUPER ALI
+<span>WARZONE</span>
+</h1>
+
+<p>
+وارد دنیایی متفاوت شو!
+<br>
+ماجراجویی، هیجان و نبردهای جذاب در انتظار تو هستند.
+<br>
+به‌زودی اطلاعات بیشتری منتشر می‌شود.
+</p>
+
+<div class="buttons">
+<a href="#download" class="btn btn-gold">
+⬇ DOWNLOAD GAME
+</a>
+
+<a href="#about" class="btn btn-dark">
+معرفی بازی
+</a>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="download">
+
+<h2 class="section-title">⬇ دانلود بازی</h2>
+
+<p class="subtitle">
+نسخه‌های رسمی SUPER ALI WARZONE
+</p>
+
+<div class="status">
+
+<h3>🎮 SUPER ALI WARZONE</h3>
+
+<p>
+برای مشاهده نسخه‌های منتشرشده و دریافت بازی
+روی دکمه زیر بزنید.
+</p>
+
+<br>
+
+<a
+href="https://github.com/efootball768900-rgb/SUPER-ALI-WARZONE/releases"
+class="btn btn-gold"
+target="_blank"
+rel="noopener">
+⬇ دانلود بازی از GitHub
+</a>
+
+<br><br>
+
+<p>پلتفرم: Android | وضعیت: در حال ساخت</p>
+
+</div>
+</section>
+
+<section class="section" id="release">
+
+<h2 class="section-title">COMING SOON</h2>
+
+<p class="subtitle">
+منتظر ورود به دنیای SUPER ALI WARZONE باشید.
+</p>
+
+<div class="status">
+
+<h3>⚡ بازی در حال ساخت است</h3>
+
+<p>تیم SUPER ALI در حال آماده‌سازی یک تجربه جدید است.</p>
+
+<div class="timer">
+<div class="time-box">
+<strong id="days">20</strong>
+<small>روز</small>
+</div>
+
+<div class="time-box">
+<strong id="hours">00</strong>
+<small>ساعت</small>
+</div>
+
+<div class="time-box">
+<strong id="minutes">00</strong>
+<small>دقیقه</small>
+</div>
+
+<div class="time-box">
+<strong id="seconds">00</strong>
+<small>ثانیه</small>
+</div>
+</div>
+
+<p id="timer-message">زمان باقی‌مانده تا تاریخ اعلام‌شده</p>
+
+</div>
+</section>
+
+<section class="section" id="features">
+
+<h2 class="section-title">ویژگی‌های بازی</h2>
+
+<p class="subtitle">نگاهی به دنیای SUPER ALI WARZONE</p>
+
+<div class="features">
+
+<div class="card">
+<div class="emoji">⚔️</div>
+<h3>نبردهای هیجان‌انگیز</h3>
+<p>ماجراجویی و چالش‌های متنوع در دنیای بازی.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🌍</div>
+<h3>محیط‌های متنوع</h3>
+<p>جهان‌های مختلف برای کشف و ماجراجویی.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🎮</div>
+<h3>گیم‌پلی جذاب</h3>
+<p>تجربه‌ای سرگرم‌کننده برای بازیکنان.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🏆</div>
+<h3>چالش‌ها</h3>
+<p>مأموریت‌ها و اهداف جذاب در مسیر بازی.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🔥</div>
+<h3>ماجراجویی</h3>
+<p>اتفاقات جدید و تجربه‌های متفاوت.</p>
+</div>
+
+<div class="card">
+<div class="emoji">👑</div>
+<h3>دنیای سوپر علی</h3>
+<p>یک ماجراجویی اختصاصی با نام SUPER ALI.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="about">
+
+<h2 class="section-title">درباره بازی</h2>
+
+<p class="subtitle">داستان SUPER ALI WARZONE</p>
+
+<div class="about">
+
+<h3 style="color:#f5c542">
+به SUPER ALI WARZONE خوش آمدید!
+</h3>
+
+یک پروژه بازی با دنیایی پر از هیجان و ماجراجویی.
+
+این وب‌سایت محل انتشار اخبار، معرفی امکانات و
+اطلاع‌رسانی درباره نسخه‌های آینده بازی خواهد بود.
+
+<br>
+
+منتظر اخبار و اتفاقات جدید باشید!
+
+</div>
+</section>
+
+<section class="section" id="news">
+
+<h2 class="section-title">اخبار و اطلاعیه‌ها</h2>
+
+<p class="subtitle">آخرین خبرهای پروژه</p>
+
+<div class="news">
+
+<div class="news-item">
+<span class="badge">در حال ساخت</span>
+<h3>🚧 توسعه بازی</h3>
+<p>
+پروژه SUPER ALI WARZONE در حال توسعه است.
+اخبار جدید در همین بخش منتشر می‌شوند.
+</p>
+</div>
+
+<div class="news-item">
+<span class="badge">به‌زودی</span>
+<h3>🎮 نسخه جدید</h3>
+<p>
+منتظر اطلاعات بیشتر درباره بازی و نسخه‌های آینده باشید.
+</p>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div style="font-size:23px;color:#f5c542;font-weight:bold">
+SUPER ALI WARZONE
+</div>
+
+<br>
+سازنده: <strong>طاها آقایی</strong>
+<br>
+© 2026 SUPER ALI - All Rights Reserved
+</footer>
+
+<script>
+const targetDate = new Date("2027-01-09T00:00:00");
+
+function updateTimer(){
+
+const now = new Date();
+const diff = targetDate - now;
+
+if(diff <= 0){
+["days","hours","minutes","seconds"].forEach(id=>{
+document.getElementById(id).textContent="00";
+});
+
+document.getElementById("timer-message").textContent=
+"زمان اعلام‌شده فرا رسیده است!";
+return;
+}
+
+const days=Math.floor(diff/86400000);
+const hours=Math.floor((diff%86400000)/3600000);
+const minutes=Math.floor((diff%3600000)/60000);
+const seconds=Math.floor((diff%60000)/1000);
+
+document.getElementById("days").textContent=String(days).padStart(2,"0");
+document.getElementById("hours").textContent=String(hours).padStart(2,"0");
+document.getElementById("minutes").textContent=String(minutes).padStart(2,"0");
+document.getElementById("seconds").textContent=String(seconds).padStart(2,"0");
+
+}
+
+updateTimer();
+setInterval(updateTimer,1000);
+</script>
+
+</body>
+</html>
